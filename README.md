@@ -1,6 +1,6 @@
-# Travel Agency — MAF + Azure AI Foundry Demo
+# Travel Agency — MAF + Microsoft Foundry Demo
 
-A multi-agent travel-agency app built with **Microsoft Agent Framework (MAF)** and **Azure AI Foundry**. Three specialist agents (triage, flights, hotels) collaborate via the **Handoff** orchestration pattern to serve customers through a Flask web UI with SSE streaming.
+A multi-agent travel-agency app built with **Microsoft Agent Framework (MAF)** and **Microsoft Foundry**. Three specialist agents (triage, flights, hotels) collaborate via the **Handoff** orchestration pattern to serve customers through a Flask web UI with SSE streaming.
 
 ```mermaid
 graph LR
@@ -19,7 +19,7 @@ graph LR
 
 - **Python 3.11+**
 - **Azure CLI** — logged in (`az login`)
-- **Azure AI Foundry project** with:
+- **Microsoft Foundry project** with:
   - A deployed **gpt-4o** (or other chat model)
   - **Application Insights** linked (for tracing — optional but recommended)
 - Packages listed below (install via pip)
@@ -38,7 +38,7 @@ pip install agent-framework[azure] azure-ai-projects azure-identity azure-monito
 Create a `.env` file in the project root:
 
 ```env
-# Azure AI Foundry project endpoint (Portal → Project settings)
+# Microsoft Foundry project endpoint (Portal → Project settings)
 FOUNDRY_PROJECT_ENDPOINT=https://<your-resource>.services.ai.azure.com/api/projects/<your-project>
 
 # Model deployment name
@@ -79,6 +79,6 @@ This repo implements **Path A — Prompt Agent**: agents are registered declarat
 ## References
 
 - [Microsoft Agent Framework docs](https://learn.microsoft.com/en-us/agent-framework/)
-- [Azure AI Foundry overview](https://learn.microsoft.com/en-us/azure/ai-foundry/foundry-overview)
+- [Microsoft Foundry overview](https://learn.microsoft.com/en-us/azure/ai-foundry/foundry-overview)
 - [Prompt Agent quickstart](https://learn.microsoft.com/en-us/azure/ai-foundry/quickstarts/create-prompt-agent)
 - [Hosted Agents (DevBlog)](https://devblogs.microsoft.com/foundry/hosted-agents/)
